@@ -1,0 +1,108 @@
+/* Nord colors: https://github.com/nordtheme/nord
+   Copyright (c) 2016-present Sven Greb, MIT License (licenses/nord.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "nord") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #3b4252;
+    --drift-bg-alt: #2e3440;
+    --drift-bg-deep: #2e3440;
+    --drift-surface: #434c5e;
+    --drift-surface-2: #4c566a;
+    --drift-surface-3: #4c566a;
+    --drift-text: #eceff4;
+    --drift-text-soft: #e5e9f0;
+    --drift-text-dim: #d8dee9;
+    --drift-red: #bf616a;
+    --drift-orange: #d08770;
+    --drift-yellow: #ebcb8b;
+    --drift-green: #a3be8c;
+    --drift-turquoise: #8fbcbb;
+    --drift-sky: #88c0d0;
+    --drift-blue: #5e81ac;
+    --drift-lavender: #81a1c1;
+    --drift-purple: #b48ead;
+    --drift-pink: #b48ead;
+    --drift-nord-teal: #8fbcbb;
+    --drift-nord-cyan: #88c0d0;
+    --drift-nord-steel: #81a1c1;
+    --drift-nord-deepblue: #5e81ac;
+    --drift-nord-red: #bf616a;
+    --drift-nord-orange: #d08770;
+    --drift-nord-yellow: #ebcb8b;
+    --drift-nord-green: #a3be8c;
+    --drift-nord-purple: #b48ead;
+    --drift-accent: var(--drift-nord-cyan);
+  }
+
+  @media -moz-pref("drift-nord-variant", "light") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #eceff4;
+    --drift-bg-alt: #e5e9f0;
+    --drift-bg-deep: #eceff4;
+    --drift-surface: #d8dee9;
+    --drift-surface-2: #cbd3e1;
+    --drift-surface-3: #b8c2d4;
+    --drift-text: #2e3440;
+    --drift-text-soft: #3b4252;
+    --drift-text-dim: #4c566a;
+    --drift-red: #854f59;
+    --drift-orange: #8f665d;
+    --drift-yellow: #9f8f6d;
+    --drift-green: #74876e;
+    --drift-turquoise: #68868a;
+    --drift-sky: #648896;
+    --drift-blue: #4b6281;
+    --drift-lavender: #60758d;
+    --drift-purple: #7e6a81;
+    --drift-pink: #7e6a81;
+    --drift-nord-teal: #68868a;
+    --drift-nord-cyan: #648896;
+    --drift-nord-steel: #60758d;
+    --drift-nord-deepblue: #4b6281;
+    --drift-nord-red: #854f59;
+    --drift-nord-orange: #8f665d;
+    --drift-nord-yellow: #9f8f6d;
+    --drift-nord-green: #74876e;
+    --drift-nord-purple: #7e6a81;
+  }
+  }
+
+  @media -moz-pref("drift-nord-accent", "teal") {
+    :root { --drift-accent: var(--drift-nord-teal); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "cyan") {
+    :root { --drift-accent: var(--drift-nord-cyan); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "steel") {
+    :root { --drift-accent: var(--drift-nord-steel); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "deepblue") {
+    :root { --drift-accent: var(--drift-nord-deepblue); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "red") {
+    :root { --drift-accent: var(--drift-nord-red); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "orange") {
+    :root { --drift-accent: var(--drift-nord-orange); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "yellow") {
+    :root { --drift-accent: var(--drift-nord-yellow); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "green") {
+    :root { --drift-accent: var(--drift-nord-green); }
+  }
+
+  @media -moz-pref("drift-nord-accent", "purple") {
+    :root { --drift-accent: var(--drift-nord-purple); }
+  }
+  }
+}

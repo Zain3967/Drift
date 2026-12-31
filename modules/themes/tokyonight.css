@@ -1,0 +1,135 @@
+/* Tokyo Night colors: https://github.com/tokyo-night/tokyo-night-vscode-theme
+   Copyright (c) 2018-present Enkia, MIT License (licenses/tokyonight.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "tokyonight") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #21222e;
+    --drift-bg-alt: #1a1b26;
+    --drift-bg-deep: #15161e;
+    --drift-surface: #2b2c3b;
+    --drift-surface-2: #363949;
+    --drift-surface-3: #44475a;
+    --drift-text: #c0caf5;
+    --drift-text-soft: #a7b0d6;
+    --drift-text-dim: #787c99;
+    --drift-red: #f7768e;
+    --drift-orange: #ff9e64;
+    --drift-yellow: #e0af68;
+    --drift-green: #9ece6a;
+    --drift-turquoise: #73daca;
+    --drift-sky: #7dcfff;
+    --drift-blue: #7aa2f7;
+    --drift-lavender: #bb9af7;
+    --drift-purple: #bb9af7;
+    --drift-pink: #f7768e;
+    --drift-tn-red: #f7768e;
+    --drift-tn-orange: #ff9e64;
+    --drift-tn-yellow: #e0af68;
+    --drift-tn-green: #9ece6a;
+    --drift-tn-aqua: #73daca;
+    --drift-tn-cyan: #7dcfff;
+    --drift-tn-blue: #7aa2f7;
+    --drift-tn-purple: #bb9af7;
+    --drift-accent: var(--drift-tn-blue);
+  }
+
+  @media -moz-pref("drift-tokyonight-variant", "storm") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #2a2e42;
+    --drift-bg-alt: #24283b;
+    --drift-bg-deep: #1d202f;
+    --drift-surface: #34384e;
+    --drift-surface-2: #3f445b;
+    --drift-surface-3: #4b506a;
+    --drift-text: #c0caf5;
+    --drift-text-soft: #a9b2d9;
+    --drift-text-dim: #8089b3;
+    --drift-red: #f7768e;
+    --drift-orange: #ff9e64;
+    --drift-yellow: #e0af68;
+    --drift-green: #9ece6a;
+    --drift-turquoise: #73daca;
+    --drift-sky: #7dcfff;
+    --drift-blue: #7aa2f7;
+    --drift-lavender: #bb9af7;
+    --drift-purple: #bb9af7;
+    --drift-pink: #f7768e;
+    --drift-tn-red: #f7768e;
+    --drift-tn-orange: #ff9e64;
+    --drift-tn-yellow: #e0af68;
+    --drift-tn-green: #9ece6a;
+    --drift-tn-aqua: #73daca;
+    --drift-tn-cyan: #7dcfff;
+    --drift-tn-blue: #7aa2f7;
+    --drift-tn-purple: #bb9af7;
+  }
+  }
+
+  @media -moz-pref("drift-tokyonight-variant", "light") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #dfe0e7;
+    --drift-bg-alt: #e6e7ed;
+    --drift-bg-deep: #dadbe1;
+    --drift-surface: #d4d6de;
+    --drift-surface-2: #c8cad4;
+    --drift-surface-3: #babcc8;
+    --drift-text: #343b58;
+    --drift-text-soft: #4f556e;
+    --drift-text-dim: #6c6e75;
+    --drift-red: #8c4351;
+    --drift-orange: #965027;
+    --drift-yellow: #8f5e15;
+    --drift-green: #385f0d;
+    --drift-turquoise: #33635c;
+    --drift-sky: #0f4b6e;
+    --drift-blue: #2959aa;
+    --drift-lavender: #5a3e8e;
+    --drift-purple: #5a3e8e;
+    --drift-pink: #8c4351;
+    --drift-tn-red: #8c4351;
+    --drift-tn-orange: #965027;
+    --drift-tn-yellow: #8f5e15;
+    --drift-tn-green: #385f0d;
+    --drift-tn-aqua: #33635c;
+    --drift-tn-cyan: #0f4b6e;
+    --drift-tn-blue: #2959aa;
+    --drift-tn-purple: #5a3e8e;
+  }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "red") {
+    :root { --drift-accent: var(--drift-tn-red); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "orange") {
+    :root { --drift-accent: var(--drift-tn-orange); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "yellow") {
+    :root { --drift-accent: var(--drift-tn-yellow); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "green") {
+    :root { --drift-accent: var(--drift-tn-green); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "aqua") {
+    :root { --drift-accent: var(--drift-tn-aqua); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "cyan") {
+    :root { --drift-accent: var(--drift-tn-cyan); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "blue") {
+    :root { --drift-accent: var(--drift-tn-blue); }
+  }
+
+  @media -moz-pref("drift-tokyonight-accent", "purple") {
+    :root { --drift-accent: var(--drift-tn-purple); }
+  }
+  }
+}

@@ -1,0 +1,71 @@
+/* Monochrome: Drift's own neutral palette */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "monochrome") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #1e1e1e;
+    --drift-bg-alt: #161616;
+    --drift-bg-deep: #0f0f0f;
+    --drift-surface: #2c2c2c;
+    --drift-surface-2: #3a3a3a;
+    --drift-surface-3: #4a4a4a;
+    --drift-text: #e6e6e6;
+    --drift-text-soft: #c4c4c4;
+    --drift-text-dim: #9a9a9a;
+    --drift-red: #d98686;
+    --drift-orange: #d9a27a;
+    --drift-yellow: #d4c07a;
+    --drift-green: #92b892;
+    --drift-turquoise: #86b8b3;
+    --drift-sky: #86b0c8;
+    --drift-blue: #8fa6cc;
+    --drift-lavender: #a9a0cc;
+    --drift-purple: #b99cc4;
+    --drift-pink: #cc98b0;
+    --drift-mono-strong: #ffffff;
+    --drift-mono-medium: #cfcfcf;
+    --drift-mono-soft: #a8a8a8;
+    --drift-accent: var(--drift-mono-medium);
+  }
+
+  @media -moz-pref("drift-monochrome-variant", "light") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #f7f7f7;
+    --drift-bg-alt: #ececec;
+    --drift-bg-deep: #e2e2e2;
+    --drift-surface: #dcdcdc;
+    --drift-surface-2: #cfcfcf;
+    --drift-surface-3: #c0c0c0;
+    --drift-text: #1c1c1c;
+    --drift-text-soft: #3a3a3a;
+    --drift-text-dim: #6a6a6a;
+    --drift-red: #9c3d3d;
+    --drift-orange: #9a5a2c;
+    --drift-yellow: #7d6a1f;
+    --drift-green: #3f6e3f;
+    --drift-turquoise: #2f6f69;
+    --drift-sky: #33637f;
+    --drift-blue: #3b5688;
+    --drift-lavender: #5a4d8c;
+    --drift-purple: #73487f;
+    --drift-pink: #8c4466;
+    --drift-mono-strong: #111111;
+    --drift-mono-medium: #3d3d3d;
+    --drift-mono-soft: #5c5c5c;
+  }
+  }
+
+  @media -moz-pref("drift-monochrome-accent", "strong") {
+    :root { --drift-accent: var(--drift-mono-strong); }
+  }
+
+  @media -moz-pref("drift-monochrome-accent", "medium") {
+    :root { --drift-accent: var(--drift-mono-medium); }
+  }
+
+  @media -moz-pref("drift-monochrome-accent", "soft") {
+    :root { --drift-accent: var(--drift-mono-soft); }
+  }
+  }
+}

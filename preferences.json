@@ -23,6 +23,26 @@
       {
         "label": "Rose Pine",
         "value": "rosepine"
+      },
+      {
+        "label": "Everforest",
+        "value": "everforest"
+      },
+      {
+        "label": "Gruvbox",
+        "value": "gruvbox"
+      },
+      {
+        "label": "Nord",
+        "value": "nord"
+      },
+      {
+        "label": "Tokyo Night",
+        "value": "tokyonight"
+      },
+      {
+        "label": "Monochrome",
+        "value": "monochrome"
       }
     ]
   },
@@ -198,6 +218,388 @@
         "if": {
           "property": "drift-theme",
           "value": "rosepine"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-everforest-variant",
+    "label": "Variant",
+    "defaultValue": "dark-medium",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dark, Hard",
+        "value": "dark-hard"
+      },
+      {
+        "label": "Dark, Medium",
+        "value": "dark-medium"
+      },
+      {
+        "label": "Dark, Soft",
+        "value": "dark-soft"
+      },
+      {
+        "label": "Light, Hard",
+        "value": "light-hard"
+      },
+      {
+        "label": "Light, Medium",
+        "value": "light-medium"
+      },
+      {
+        "label": "Light, Soft",
+        "value": "light-soft"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "everforest"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-everforest-accent",
+    "label": "Accent color",
+    "defaultValue": "green",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Orange",
+        "value": "orange"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Aqua",
+        "value": "aqua"
+      },
+      {
+        "label": "Blue",
+        "value": "blue"
+      },
+      {
+        "label": "Purple",
+        "value": "purple"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "everforest"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-gruvbox-variant",
+    "label": "Variant",
+    "defaultValue": "dark-medium",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dark, Hard",
+        "value": "dark-hard"
+      },
+      {
+        "label": "Dark, Medium",
+        "value": "dark-medium"
+      },
+      {
+        "label": "Dark, Soft",
+        "value": "dark-soft"
+      },
+      {
+        "label": "Light, Hard",
+        "value": "light-hard"
+      },
+      {
+        "label": "Light, Medium",
+        "value": "light-medium"
+      },
+      {
+        "label": "Light, Soft",
+        "value": "light-soft"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "gruvbox"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-gruvbox-accent",
+    "label": "Accent color",
+    "defaultValue": "orange",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Orange",
+        "value": "orange"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Aqua",
+        "value": "aqua"
+      },
+      {
+        "label": "Blue",
+        "value": "blue"
+      },
+      {
+        "label": "Purple",
+        "value": "purple"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "gruvbox"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-nord-variant",
+    "label": "Variant",
+    "defaultValue": "dark",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dark",
+        "value": "dark"
+      },
+      {
+        "label": "Light",
+        "value": "light"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "nord"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-nord-accent",
+    "label": "Accent color",
+    "defaultValue": "cyan",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Teal",
+        "value": "teal"
+      },
+      {
+        "label": "Cyan",
+        "value": "cyan"
+      },
+      {
+        "label": "Steel",
+        "value": "steel"
+      },
+      {
+        "label": "Deep blue",
+        "value": "deepblue"
+      },
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Orange",
+        "value": "orange"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Purple",
+        "value": "purple"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "nord"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-tokyonight-variant",
+    "label": "Variant",
+    "defaultValue": "night",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Night",
+        "value": "night"
+      },
+      {
+        "label": "Storm",
+        "value": "storm"
+      },
+      {
+        "label": "Light",
+        "value": "light"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "tokyonight"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-tokyonight-accent",
+    "label": "Accent color",
+    "defaultValue": "blue",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Orange",
+        "value": "orange"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Aqua",
+        "value": "aqua"
+      },
+      {
+        "label": "Cyan",
+        "value": "cyan"
+      },
+      {
+        "label": "Blue",
+        "value": "blue"
+      },
+      {
+        "label": "Purple",
+        "value": "purple"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "tokyonight"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-monochrome-variant",
+    "label": "Variant",
+    "defaultValue": "dark",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dark",
+        "value": "dark"
+      },
+      {
+        "label": "Light",
+        "value": "light"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "monochrome"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-monochrome-accent",
+    "label": "Accent color",
+    "defaultValue": "medium",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Strong",
+        "value": "strong"
+      },
+      {
+        "label": "Medium",
+        "value": "medium"
+      },
+      {
+        "label": "Soft",
+        "value": "soft"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "monochrome"
         }
       }
     ]

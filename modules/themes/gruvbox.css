@@ -1,0 +1,224 @@
+/* Gruvbox colors: https://github.com/morhetz/gruvbox
+   Copyright (c) Pavel Pertsev (morhetz), MIT License (licenses/gruvbox.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "gruvbox") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #32302f;
+    --drift-bg-alt: #282828;
+    --drift-bg-deep: #1d2021;
+    --drift-surface: #3c3836;
+    --drift-surface-2: #504945;
+    --drift-surface-3: #665c54;
+    --drift-text: #ebdbb2;
+    --drift-text-soft: #d5c4a1;
+    --drift-text-dim: #a89984;
+    --drift-red: #fb4934;
+    --drift-orange: #fe8019;
+    --drift-yellow: #fabd2f;
+    --drift-green: #b8bb26;
+    --drift-turquoise: #8ec07c;
+    --drift-sky: #8ec07c;
+    --drift-blue: #83a598;
+    --drift-lavender: #d3869b;
+    --drift-purple: #d3869b;
+    --drift-pink: #d3869b;
+    --drift-gb-red: #fb4934;
+    --drift-gb-orange: #fe8019;
+    --drift-gb-yellow: #fabd2f;
+    --drift-gb-green: #b8bb26;
+    --drift-gb-aqua: #8ec07c;
+    --drift-gb-blue: #83a598;
+    --drift-gb-purple: #d3869b;
+    --drift-accent: var(--drift-gb-orange);
+  }
+
+  @media -moz-pref("drift-gruvbox-variant", "dark-hard") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #282828;
+    --drift-bg-alt: #1d2021;
+    --drift-bg-deep: #1d2021;
+    --drift-surface: #3c3836;
+    --drift-surface-2: #504945;
+    --drift-surface-3: #665c54;
+    --drift-text: #ebdbb2;
+    --drift-text-soft: #d5c4a1;
+    --drift-text-dim: #a89984;
+    --drift-red: #fb4934;
+    --drift-orange: #fe8019;
+    --drift-yellow: #fabd2f;
+    --drift-green: #b8bb26;
+    --drift-turquoise: #8ec07c;
+    --drift-sky: #8ec07c;
+    --drift-blue: #83a598;
+    --drift-lavender: #d3869b;
+    --drift-purple: #d3869b;
+    --drift-pink: #d3869b;
+    --drift-gb-red: #fb4934;
+    --drift-gb-orange: #fe8019;
+    --drift-gb-yellow: #fabd2f;
+    --drift-gb-green: #b8bb26;
+    --drift-gb-aqua: #8ec07c;
+    --drift-gb-blue: #83a598;
+    --drift-gb-purple: #d3869b;
+  }
+  }
+
+  @media -moz-pref("drift-gruvbox-variant", "dark-soft") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #3c3836;
+    --drift-bg-alt: #32302f;
+    --drift-bg-deep: #282828;
+    --drift-surface: #45403d;
+    --drift-surface-2: #504945;
+    --drift-surface-3: #665c54;
+    --drift-text: #ebdbb2;
+    --drift-text-soft: #d5c4a1;
+    --drift-text-dim: #a89984;
+    --drift-red: #fb4934;
+    --drift-orange: #fe8019;
+    --drift-yellow: #fabd2f;
+    --drift-green: #b8bb26;
+    --drift-turquoise: #8ec07c;
+    --drift-sky: #8ec07c;
+    --drift-blue: #83a598;
+    --drift-lavender: #d3869b;
+    --drift-purple: #d3869b;
+    --drift-pink: #d3869b;
+    --drift-gb-red: #fb4934;
+    --drift-gb-orange: #fe8019;
+    --drift-gb-yellow: #fabd2f;
+    --drift-gb-green: #b8bb26;
+    --drift-gb-aqua: #8ec07c;
+    --drift-gb-blue: #83a598;
+    --drift-gb-purple: #d3869b;
+  }
+  }
+
+  @media -moz-pref("drift-gruvbox-variant", "light-hard") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #fbf1c7;
+    --drift-bg-alt: #f9f5d7;
+    --drift-bg-deep: #f2e5bc;
+    --drift-surface: #ebdbb2;
+    --drift-surface-2: #d5c4a1;
+    --drift-surface-3: #bdae93;
+    --drift-text: #3c3836;
+    --drift-text-soft: #504945;
+    --drift-text-dim: #7c6f64;
+    --drift-red: #9d0006;
+    --drift-orange: #af3a03;
+    --drift-yellow: #b57614;
+    --drift-green: #79740e;
+    --drift-turquoise: #427b58;
+    --drift-sky: #427b58;
+    --drift-blue: #076678;
+    --drift-lavender: #8f3f71;
+    --drift-purple: #8f3f71;
+    --drift-pink: #8f3f71;
+    --drift-gb-red: #9d0006;
+    --drift-gb-orange: #af3a03;
+    --drift-gb-yellow: #b57614;
+    --drift-gb-green: #79740e;
+    --drift-gb-aqua: #427b58;
+    --drift-gb-blue: #076678;
+    --drift-gb-purple: #8f3f71;
+  }
+  }
+
+  @media -moz-pref("drift-gruvbox-variant", "light-medium") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #f2e5bc;
+    --drift-bg-alt: #fbf1c7;
+    --drift-bg-deep: #ebdbb2;
+    --drift-surface: #ebdbb2;
+    --drift-surface-2: #d5c4a1;
+    --drift-surface-3: #bdae93;
+    --drift-text: #3c3836;
+    --drift-text-soft: #504945;
+    --drift-text-dim: #7c6f64;
+    --drift-red: #9d0006;
+    --drift-orange: #af3a03;
+    --drift-yellow: #b57614;
+    --drift-green: #79740e;
+    --drift-turquoise: #427b58;
+    --drift-sky: #427b58;
+    --drift-blue: #076678;
+    --drift-lavender: #8f3f71;
+    --drift-purple: #8f3f71;
+    --drift-pink: #8f3f71;
+    --drift-gb-red: #9d0006;
+    --drift-gb-orange: #af3a03;
+    --drift-gb-yellow: #b57614;
+    --drift-gb-green: #79740e;
+    --drift-gb-aqua: #427b58;
+    --drift-gb-blue: #076678;
+    --drift-gb-purple: #8f3f71;
+  }
+  }
+
+  @media -moz-pref("drift-gruvbox-variant", "light-soft") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #ebdbb2;
+    --drift-bg-alt: #f2e5bc;
+    --drift-bg-deep: #d5c4a1;
+    --drift-surface: #ebdbb2;
+    --drift-surface-2: #d5c4a1;
+    --drift-surface-3: #bdae93;
+    --drift-text: #3c3836;
+    --drift-text-soft: #504945;
+    --drift-text-dim: #7c6f64;
+    --drift-red: #9d0006;
+    --drift-orange: #af3a03;
+    --drift-yellow: #b57614;
+    --drift-green: #79740e;
+    --drift-turquoise: #427b58;
+    --drift-sky: #427b58;
+    --drift-blue: #076678;
+    --drift-lavender: #8f3f71;
+    --drift-purple: #8f3f71;
+    --drift-pink: #8f3f71;
+    --drift-gb-red: #9d0006;
+    --drift-gb-orange: #af3a03;
+    --drift-gb-yellow: #b57614;
+    --drift-gb-green: #79740e;
+    --drift-gb-aqua: #427b58;
+    --drift-gb-blue: #076678;
+    --drift-gb-purple: #8f3f71;
+  }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "red") {
+    :root { --drift-accent: var(--drift-gb-red); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "orange") {
+    :root { --drift-accent: var(--drift-gb-orange); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "yellow") {
+    :root { --drift-accent: var(--drift-gb-yellow); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "green") {
+    :root { --drift-accent: var(--drift-gb-green); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "aqua") {
+    :root { --drift-accent: var(--drift-gb-aqua); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "blue") {
+    :root { --drift-accent: var(--drift-gb-blue); }
+  }
+
+  @media -moz-pref("drift-gruvbox-accent", "purple") {
+    :root { --drift-accent: var(--drift-gb-purple); }
+  }
+  }
+}
