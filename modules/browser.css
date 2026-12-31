@@ -185,4 +185,10 @@
     --zen-settings-success-color: var(--drift-green) !important;
     --zen-settings-warning-color: var(--drift-yellow) !important;
   }
+
+  /* selected item in the small settings window's sidebar (not while searching) */
+  :root:not([data-filtering]) .zen-settings-category[aria-selected="true"] {
+    background: var(--drift-accent) !important;
+    color: var(--drift-on-accent) !important;
+  }
 }
