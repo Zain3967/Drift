@@ -615,8 +615,10 @@
         "label": "Accent",
         "value": "accent"
       },
-      {
+           {
         "label": "Text",
-                "value": "text"
+        "value": "text"
       }
     ]
+  }
+]
