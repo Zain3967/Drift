@@ -1,0 +1,23 @@
+{
+  "id": "Drift",
+  "name": "Drift",
+  "description": "A light visual overhaul for Zen Browser.",
+  "homepage": "https://github.com/Zain3967/Drift",
+  "author": "Zain3967",
+  "version": "0.1.0",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "style": {
+    "chrome": "chrome.css",
+    "content": "content.css"
+  },
+  "preferences": "preferences.json",
+  "tags": [
+    "chrome",
+    "theme",
+    "animation"
+  ],
+  "fork": [
+    "zen"
+  ]
+}

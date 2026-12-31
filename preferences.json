@@ -1,0 +1,131 @@
+[
+  {
+    "type": "text",
+    "label": "**Theme**",
+    "size": "20px",
+    "margin": "10px 0 15px 0"
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-theme",
+    "label": "Color theme",
+    "defaultValue": "zen",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Zen default (workspace colors)",
+        "value": "zen"
+      },
+      {
+        "label": "Catppuccin",
+        "value": "catppuccin"
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-catppuccin-flavor",
+    "label": "Flavor",
+    "defaultValue": "mocha",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Latte",
+        "value": "latte"
+      },
+      {
+        "label": "Frappé",
+        "value": "frappe"
+      },
+      {
+        "label": "Macchiato",
+        "value": "macchiato"
+      },
+      {
+        "label": "Mocha",
+        "value": "mocha"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "catppuccin"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-catppuccin-accent",
+    "label": "Accent color",
+    "defaultValue": "mauve",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Rosewater",
+        "value": "rosewater"
+      },
+      {
+        "label": "Flamingo",
+        "value": "flamingo"
+      },
+      {
+        "label": "Pink",
+        "value": "pink"
+      },
+      {
+        "label": "Mauve",
+        "value": "mauve"
+      },
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Maroon",
+        "value": "maroon"
+      },
+      {
+        "label": "Peach",
+        "value": "peach"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Teal",
+        "value": "teal"
+      },
+      {
+        "label": "Sky",
+        "value": "sky"
+      },
+      {
+        "label": "Sapphire",
+        "value": "sapphire"
+      },
+      {
+        "label": "Blue",
+        "value": "blue"
+      },
+      {
+        "label": "Lavender",
+        "value": "lavender"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "catppuccin"
+        }
+      }
+    ]
+  }
+]

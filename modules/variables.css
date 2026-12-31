@@ -1,0 +1,57 @@
+/* Drift: shared tokens */
+:root {
+  /* shape and motion, used by later modules */
+  --drift-radius: 12px;
+  --drift-blur: 16px;
+  --drift-shadow: 0 6px 24px rgb(0 0 0 / 0.25);
+  --drift-speed: 250ms;
+  --drift-ease: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* "Zen default" colors; theme files replace these */
+  --drift-accent: var(--zen-primary-color, AccentColor);
+  --drift-bg: var(--arrowpanel-background, Canvas);
+  --drift-text: var(--toolbar-color, CanvasText);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --drift-speed: 0ms;
+  }
+}
+
+/* Put the theme on Zen's variables. Skipped for "Zen default".
+   !important: Zen sets some of these inline for workspace colors. */
+:root:has([drift-theme]:not([drift-theme="zen"])) {
+  --zen-primary-color: var(--drift-accent) !important;
+  --zen-colors-primary: var(--drift-surface) !important;
+  --zen-colors-secondary: var(--drift-surface) !important;
+  --zen-colors-tertiary: var(--drift-bg-alt) !important;
+  --zen-colors-border: var(--drift-accent) !important;
+
+  --lwt-text-color: var(--drift-text) !important;
+  --toolbar-color: var(--drift-text) !important;
+  --toolbar-field-color: var(--drift-text) !important;
+  --toolbar-field-focus-color: var(--drift-text) !important;
+  --sidebar-text-color: var(--drift-text) !important;
+  --lwt-sidebar-text-color: var(--drift-text) !important;
+  --tab-selected-textcolor: var(--drift-text) !important;
+  --newtab-text-primary-color: var(--drift-text) !important;
+  --arrowpanel-color: var(--drift-text) !important;
+  --toolbarbutton-icon-fill: var(--drift-accent) !important;
+
+  --arrowpanel-background: var(--drift-bg) !important;
+  --newtab-background-color: var(--drift-bg) !important;
+  --toolbar-bgcolor: var(--drift-surface) !important;
+  --lwt-sidebar-background-color: var(--drift-bg-deep) !important;
+  --zen-themed-toolbar-bg: var(--drift-bg-alt) !important;
+  --zen-main-browser-background: var(--drift-bg-alt) !important;
+  --toolbox-bgcolor-inactive: var(--drift-bg-alt) !important;
+
+  & .urlbar-background {
+    background-color: var(--drift-bg) !important;
+  }
+
+  & :is(hbox#titlebar, #TabsToolbar, #zen-appcontent-navbar-container) {
+    background-color: var(--drift-bg-alt) !important;
+  }
+}

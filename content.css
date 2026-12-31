@@ -1,0 +1,8 @@
+/* Hide the Catppuccin settings until that theme is picked.
+   Sine only applies conditions after a setting changes. */
+@-moz-document url-prefix("about:preferences"), url-prefix("about:settings") {
+  .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="zen"])
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent) {
+    display: none;
+  }
+}

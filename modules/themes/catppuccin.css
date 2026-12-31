@@ -1,0 +1,147 @@
+/* Catppuccin colors: https://github.com/catppuccin/palette
+   Zen variable mapping adapted from https://github.com/catppuccin/zen-browser
+   Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
+
+/* base rule: Mocha Mauve, so nothing is ever undefined */
+:root:has([drift-theme="catppuccin"]) {
+  color-scheme: dark;
+  --drift-ctp-base: #1e1e2e;
+  --drift-ctp-mantle: #181825;
+  --drift-ctp-crust: #11111b;
+  --drift-ctp-surface0: #313244;
+  --drift-ctp-text: #cdd6f4;
+  --drift-ctp-rosewater: #f5e0dc;
+  --drift-ctp-flamingo: #f2cdcd;
+  --drift-ctp-pink: #f5c2e7;
+  --drift-ctp-mauve: #cba6f7;
+  --drift-ctp-red: #f38ba8;
+  --drift-ctp-maroon: #eba0ac;
+  --drift-ctp-peach: #fab387;
+  --drift-ctp-yellow: #f9e2af;
+  --drift-ctp-green: #a6e3a1;
+  --drift-ctp-teal: #94e2d5;
+  --drift-ctp-sky: #89dceb;
+  --drift-ctp-sapphire: #74c7ec;
+  --drift-ctp-blue: #89b4fa;
+  --drift-ctp-lavender: #b4befe;
+
+  --drift-accent: var(--drift-ctp-mauve);
+  --drift-bg: var(--drift-ctp-base);
+  --drift-bg-alt: var(--drift-ctp-mantle);
+  --drift-bg-deep: var(--drift-ctp-crust);
+  --drift-surface: var(--drift-ctp-surface0);
+  --drift-text: var(--drift-ctp-text);
+}
+
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="latte"]) {
+  color-scheme: light;
+  --drift-ctp-base: #eff1f5;
+  --drift-ctp-mantle: #e6e9ef;
+  --drift-ctp-crust: #dce0e8;
+  --drift-ctp-surface0: #ccd0da;
+  --drift-ctp-text: #4c4f69;
+  --drift-ctp-rosewater: #dc8a78;
+  --drift-ctp-flamingo: #dd7878;
+  --drift-ctp-pink: #ea76cb;
+  --drift-ctp-mauve: #8839ef;
+  --drift-ctp-red: #d20f39;
+  --drift-ctp-maroon: #e64553;
+  --drift-ctp-peach: #fe640b;
+  --drift-ctp-yellow: #df8e1d;
+  --drift-ctp-green: #40a02b;
+  --drift-ctp-teal: #179299;
+  --drift-ctp-sky: #04a5e5;
+  --drift-ctp-sapphire: #209fb5;
+  --drift-ctp-blue: #1e66f5;
+  --drift-ctp-lavender: #7287fd;
+}
+
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="frappe"]) {
+  color-scheme: dark;
+  --drift-ctp-base: #303446;
+  --drift-ctp-mantle: #292c3c;
+  --drift-ctp-crust: #232634;
+  --drift-ctp-surface0: #414559;
+  --drift-ctp-text: #c6d0f5;
+  --drift-ctp-rosewater: #f2d5cf;
+  --drift-ctp-flamingo: #eebebe;
+  --drift-ctp-pink: #f4b8e4;
+  --drift-ctp-mauve: #ca9ee6;
+  --drift-ctp-red: #e78284;
+  --drift-ctp-maroon: #ea999c;
+  --drift-ctp-peach: #ef9f76;
+  --drift-ctp-yellow: #e5c890;
+  --drift-ctp-green: #a6d189;
+  --drift-ctp-teal: #81c8be;
+  --drift-ctp-sky: #99d1db;
+  --drift-ctp-sapphire: #85c1dc;
+  --drift-ctp-blue: #8caaee;
+  --drift-ctp-lavender: #babbf1;
+}
+
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="macchiato"]) {
+  color-scheme: dark;
+  --drift-ctp-base: #24273a;
+  --drift-ctp-mantle: #1e2030;
+  --drift-ctp-crust: #181926;
+  --drift-ctp-surface0: #363a4f;
+  --drift-ctp-text: #cad3f5;
+  --drift-ctp-rosewater: #f4dbd6;
+  --drift-ctp-flamingo: #f0c6c6;
+  --drift-ctp-pink: #f5bde6;
+  --drift-ctp-mauve: #c6a0f6;
+  --drift-ctp-red: #ed8796;
+  --drift-ctp-maroon: #ee99a0;
+  --drift-ctp-peach: #f5a97f;
+  --drift-ctp-yellow: #eed49f;
+  --drift-ctp-green: #a6da95;
+  --drift-ctp-teal: #8bd5ca;
+  --drift-ctp-sky: #91d7e3;
+  --drift-ctp-sapphire: #7dc4e4;
+  --drift-ctp-blue: #8aadf4;
+  --drift-ctp-lavender: #b7bdf8;
+}
+
+/* accents */
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="rosewater"]) {
+  --drift-accent: var(--drift-ctp-rosewater);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="flamingo"]) {
+  --drift-accent: var(--drift-ctp-flamingo);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="pink"]) {
+  --drift-accent: var(--drift-ctp-pink);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="mauve"]) {
+  --drift-accent: var(--drift-ctp-mauve);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="red"]) {
+  --drift-accent: var(--drift-ctp-red);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="maroon"]) {
+  --drift-accent: var(--drift-ctp-maroon);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="peach"]) {
+  --drift-accent: var(--drift-ctp-peach);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="yellow"]) {
+  --drift-accent: var(--drift-ctp-yellow);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="green"]) {
+  --drift-accent: var(--drift-ctp-green);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="teal"]) {
+  --drift-accent: var(--drift-ctp-teal);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="sky"]) {
+  --drift-accent: var(--drift-ctp-sky);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="sapphire"]) {
+  --drift-accent: var(--drift-ctp-sapphire);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="blue"]) {
+  --drift-accent: var(--drift-ctp-blue);
+}
+:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="lavender"]) {
+  --drift-accent: var(--drift-ctp-lavender);
+}
