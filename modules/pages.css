@@ -2,7 +2,7 @@
    Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
 /* Internal pages */
 @-moz-document url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   :root {
     --in-content-page-background: var(--drift-bg) !important;
     --in-content-page-color: var(--drift-text) !important;
@@ -27,7 +27,7 @@
 }
 
 @-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   :root {
     --newtab-background-color: var(--drift-bg) !important;
     --newtab-background-card: var(--drift-bg-alt) !important;
@@ -69,7 +69,7 @@
 }
 
 @-moz-document url-prefix("about:preferences"), url-prefix("about:settings") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   .main-content,
   #categories {
     background-color: var(--drift-bg) !important;
@@ -110,7 +110,7 @@
 }
 
 @-moz-document url-prefix("about:addons") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   :root {
     --zen-dark-color-mix-base: var(--drift-bg-alt) !important;
   }
@@ -121,7 +121,7 @@
 }
 
 @-moz-document url-prefix("about:protections") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   :root {
     --social-color: var(--drift-purple) !important;
     --cookie-color: var(--drift-sky) !important;

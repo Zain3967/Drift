@@ -1,0 +1,63 @@
+/* Nothing: Drift's own palette, inspired by Nothing's black, white and red look */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "nothing") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #0c0c0c;
+    --drift-bg-alt: #000000;
+    --drift-bg-deep: #000000;
+    --drift-surface: #1b1b1b;
+    --drift-surface-2: #262626;
+    --drift-surface-3: #333333;
+    --drift-text: #ffffff;
+    --drift-text-soft: #cfcfcf;
+    --drift-text-dim: #929292;
+    --drift-red: #d71921;
+    --drift-orange: #e07a3f;
+    --drift-yellow: #e0b84a;
+    --drift-green: #5fae6e;
+    --drift-turquoise: #55aaa5;
+    --drift-sky: #62a8d0;
+    --drift-blue: #5b86d6;
+    --drift-lavender: #9a8cd0;
+    --drift-purple: #a77bc4;
+    --drift-pink: #d07aa0;
+    --drift-accent: var(--drift-red);
+  }
+
+  @media -moz-pref("drift-nothing-variant", "light") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #ffffff;
+    --drift-bg-alt: #f2f2f2;
+    --drift-bg-deep: #e8e8e8;
+    --drift-surface: #e4e4e4;
+    --drift-surface-2: #d6d6d6;
+    --drift-surface-3: #c2c2c2;
+    --drift-text: #000000;
+    --drift-text-soft: #333333;
+    --drift-text-dim: #6b6b6b;
+    --drift-red: #d71921;
+    --drift-orange: #b0561c;
+    --drift-yellow: #80610a;
+    --drift-green: #2f7040;
+    --drift-turquoise: #1f6f6a;
+    --drift-sky: #1d668c;
+    --drift-blue: #2b56a8;
+    --drift-lavender: #5a479c;
+    --drift-purple: #70408c;
+    --drift-pink: #9c3a68;
+  }
+  }
+
+  /* white text on red; :root:root beats the default in tokens.css */
+  :root:root {
+    --drift-on-accent: #ffffff;
+  }
+
+  @media -moz-pref("drift-nothing-accent", "mono") {
+    :root { --drift-accent: var(--drift-text); }
+    :root:root { --drift-on-accent: var(--drift-bg-deep); }
+  }
+  }
+}

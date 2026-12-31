@@ -5,6 +5,7 @@
 @import url("modules/themes/nord.css");
 @import url("modules/themes/tokyonight.css");
 @import url("modules/themes/monochrome.css");
+@import url("modules/themes/nothing.css");
 @import url("modules/tokens.css");
 @import url("modules/pages.css");
 
@@ -12,35 +13,39 @@
    Sine only applies conditions after a setting changes. */
 @-moz-document url-prefix("about:preferences"), url-prefix("about:settings") {
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="zen"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-icon-color) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent, #drift-icon-color) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="catppuccin"])
-    :is(#drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="rosepine"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="everforest"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="gruvbox"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="nord"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="tokyonight"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-monochrome-variant, #drift-monochrome-accent, #drift-nothing-variant, #drift-nothing-accent) {
     display: none;
   }
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="monochrome"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-nothing-variant, #drift-nothing-accent) {
+    display: none;
+  }
+  .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="nothing"])
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-everforest-variant, #drift-everforest-accent, #drift-gruvbox-variant, #drift-gruvbox-accent, #drift-nord-variant, #drift-nord-accent, #drift-tokyonight-variant, #drift-tokyonight-accent, #drift-monochrome-variant, #drift-monochrome-accent) {
     display: none;
   }
 }

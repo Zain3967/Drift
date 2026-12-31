@@ -43,6 +43,10 @@
       {
         "label": "Monochrome",
         "value": "monochrome"
+      },
+      {
+        "label": "Nothing",
+        "value": "nothing"
       }
     ]
   },
@@ -606,6 +610,56 @@
   },
   {
     "type": "dropdown",
+    "property": "drift-nothing-variant",
+    "label": "Variant",
+    "defaultValue": "dark",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dark",
+        "value": "dark"
+      },
+      {
+        "label": "Light",
+        "value": "light"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "nothing"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-nothing-accent",
+    "label": "Accent color",
+    "defaultValue": "red",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Mono",
+        "value": "mono"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "nothing"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
     "property": "drift-icon-color",
     "label": "Icon color",
     "defaultValue": "accent",
@@ -615,7 +669,7 @@
         "label": "Accent",
         "value": "accent"
       },
-           {
+      {
         "label": "Text",
         "value": "text"
       }

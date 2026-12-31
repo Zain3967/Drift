@@ -1,7 +1,7 @@
 /* Adapted from Catppuccin for Zen Browser: https://github.com/catppuccin/zen-browser
    Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
 /* Browser window: sidebar, toolbar, URL bar, tabs, menus and icons */
-@media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome") {
+@media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
   :root {
     --drift-icon-fill: var(--drift-accent);
   }
