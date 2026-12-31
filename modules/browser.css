@@ -52,9 +52,14 @@
     --tab-background-color-hover: color-mix(in srgb, var(--drift-surface) 70%, transparent) !important;
     --zen-sidebar-notification-bg: var(--drift-bg) !important;
     --zen-sidebar-themed-icon-fill: var(--drift-icon-fill) !important;
+    /* floating sidebar in compact mode: blurred and solid versions */
+    --zen-compact-mode-toolbar-acrylic-background: color-mix(in srgb, var(--drift-bg-alt) 80%, transparent) !important;
+    --zen-compact-mode-toolbar-background: var(--drift-bg-alt) !important;
   }
 
   :root[zen-private-window="true"] {
+    --zen-compact-mode-toolbar-acrylic-background: color-mix(in srgb, var(--drift-bg-deep) 80%, transparent) !important;
+    --zen-compact-mode-toolbar-background: var(--drift-bg-deep) !important;
     --zen-main-browser-background: var(--drift-bg-deep) !important;
     --zen-main-browser-background-toolbar: var(--drift-bg-deep) !important;
     --zen-main-browser-background-old: var(--drift-bg-deep) !important;
