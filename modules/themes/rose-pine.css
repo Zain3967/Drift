@@ -1,0 +1,121 @@
+/* Rose Pine colors: https://github.com/rose-pine/palette
+   Copyright (c) mvllow and Rosé Pine, MIT License (licenses/rose-pine.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "rosepine") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #1f1d2e;
+    --drift-bg-alt: #191724;
+    --drift-bg-deep: #191724;
+    --drift-surface: #26233a;
+    --drift-surface-2: #403d52;
+    --drift-surface-3: #524f67;
+    --drift-text: #e0def4;
+    --drift-text-soft: #908caa;
+    --drift-text-dim: #908caa;
+    --drift-red: #eb6f92;
+    --drift-orange: #ebbcba;
+    --drift-yellow: #f6c177;
+    --drift-green: #95b1ac;
+    --drift-turquoise: #9ccfd8;
+    --drift-sky: #9ccfd8;
+    --drift-blue: #31748f;
+    --drift-lavender: #c4a7e7;
+    --drift-purple: #c4a7e7;
+    --drift-pink: #ebbcba;
+    --drift-rp-love: #eb6f92;
+    --drift-rp-gold: #f6c177;
+    --drift-rp-rose: #ebbcba;
+    --drift-rp-pine: #31748f;
+    --drift-rp-foam: #9ccfd8;
+    --drift-rp-iris: #c4a7e7;
+    --drift-accent: var(--drift-rp-iris);
+  }
+
+  @media -moz-pref("drift-rosepine-variant", "moon") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #2a273f;
+    --drift-bg-alt: #232136;
+    --drift-bg-deep: #232136;
+    --drift-surface: #393552;
+    --drift-surface-2: #44415a;
+    --drift-surface-3: #56526e;
+    --drift-text: #e0def4;
+    --drift-text-soft: #908caa;
+    --drift-text-dim: #908caa;
+    --drift-red: #eb6f92;
+    --drift-orange: #ea9a97;
+    --drift-yellow: #f6c177;
+    --drift-green: #95b1ac;
+    --drift-turquoise: #9ccfd8;
+    --drift-sky: #9ccfd8;
+    --drift-blue: #3e8fb0;
+    --drift-lavender: #c4a7e7;
+    --drift-purple: #c4a7e7;
+    --drift-pink: #ea9a97;
+    --drift-rp-love: #eb6f92;
+    --drift-rp-gold: #f6c177;
+    --drift-rp-rose: #ea9a97;
+    --drift-rp-pine: #3e8fb0;
+    --drift-rp-foam: #9ccfd8;
+    --drift-rp-iris: #c4a7e7;
+  }
+  }
+
+  @media -moz-pref("drift-rosepine-variant", "dawn") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #fffaf3;
+    --drift-bg-alt: #faf4ed;
+    --drift-bg-deep: #faf4ed;
+    --drift-surface: #f2e9e1;
+    --drift-surface-2: #dfdad9;
+    --drift-surface-3: #cecacd;
+    --drift-text: #464261;
+    --drift-text-soft: #797593;
+    --drift-text-dim: #797593;
+    --drift-red: #b4637a;
+    --drift-orange: #d7827e;
+    --drift-yellow: #ea9d34;
+    --drift-green: #6d8f89;
+    --drift-turquoise: #56949f;
+    --drift-sky: #56949f;
+    --drift-blue: #286983;
+    --drift-lavender: #907aa9;
+    --drift-purple: #907aa9;
+    --drift-pink: #d7827e;
+    --drift-rp-love: #b4637a;
+    --drift-rp-gold: #ea9d34;
+    --drift-rp-rose: #d7827e;
+    --drift-rp-pine: #286983;
+    --drift-rp-foam: #56949f;
+    --drift-rp-iris: #907aa9;
+  }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "love") {
+    :root { --drift-accent: var(--drift-rp-love); }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "gold") {
+    :root { --drift-accent: var(--drift-rp-gold); }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "rose") {
+    :root { --drift-accent: var(--drift-rp-rose); }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "pine") {
+    :root { --drift-accent: var(--drift-rp-pine); }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "foam") {
+    :root { --drift-accent: var(--drift-rp-foam); }
+  }
+
+  @media -moz-pref("drift-rosepine-accent", "iris") {
+    :root { --drift-accent: var(--drift-rp-iris); }
+  }
+  }
+}

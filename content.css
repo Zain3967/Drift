@@ -1,12 +1,23 @@
 @import url("modules/themes/catppuccin.css");
+@import url("modules/themes/rose-pine.css");
 @import url("modules/tokens.css");
 @import url("modules/pages.css");
 
-/* Hide the Catppuccin settings until that theme is picked.
+/* Show only the picked theme's settings on first open.
    Sine only applies conditions after a setting changes. */
 @-moz-document url-prefix("about:preferences"), url-prefix("about:settings") {
   .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="zen"])
-    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-icon-color) {
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent, #drift-rosepine-variant, #drift-rosepine-accent, #drift-icon-color) {
+    display: none;
+  }
+
+  .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="catppuccin"])
+    :is(#drift-rosepine-variant, #drift-rosepine-accent) {
+    display: none;
+  }
+
+  .sineItemPreferenceDialogContent:has(#drift-theme menulist[value="rosepine"])
+    :is(#drift-catppuccin-flavor, #drift-catppuccin-accent) {
     display: none;
   }
 }

@@ -19,6 +19,10 @@
       {
         "label": "Catppuccin",
         "value": "catppuccin"
+      },
+      {
+        "label": "Rose Pine",
+        "value": "rosepine"
       }
     ]
   },
@@ -130,6 +134,76 @@
   },
   {
     "type": "dropdown",
+    "property": "drift-rosepine-variant",
+    "label": "Variant",
+    "defaultValue": "main",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Main",
+        "value": "main"
+      },
+      {
+        "label": "Moon",
+        "value": "moon"
+      },
+      {
+        "label": "Dawn",
+        "value": "dawn"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "rosepine"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-rosepine-accent",
+    "label": "Accent color",
+    "defaultValue": "iris",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Love",
+        "value": "love"
+      },
+      {
+        "label": "Gold",
+        "value": "gold"
+      },
+      {
+        "label": "Rose",
+        "value": "rose"
+      },
+      {
+        "label": "Pine",
+        "value": "pine"
+      },
+      {
+        "label": "Foam",
+        "value": "foam"
+      },
+      {
+        "label": "Iris",
+        "value": "iris"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "rosepine"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
     "property": "drift-icon-color",
     "label": "Icon color",
     "defaultValue": "accent",
@@ -149,6 +223,12 @@
         "if": {
           "property": "drift-theme",
           "value": "catppuccin"
+        }
+      },
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "rosepine"
         }
       }
     ]
