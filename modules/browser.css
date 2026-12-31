@@ -163,4 +163,26 @@
   #zenEditBookmarkPanelFaviconContainer {
     background: var(--drift-bg-deep) !important;
   }
+
+  /* Zen's small settings window has its own color variables */
+  :root {
+    --zen-settings-background: var(--drift-bg) !important;
+    --zen-settings-sidebar-background: var(--drift-bg-alt) !important;
+    --zen-settings-sidebar-translucent-background: color-mix(in srgb, var(--drift-bg-alt) 40%, transparent) !important;
+    --zen-settings-sticky-background: var(--drift-bg) !important;
+    --zen-settings-card-background: color-mix(in srgb, var(--drift-surface) 60%, transparent) !important;
+    --zen-settings-win-card-background: color-mix(in srgb, var(--drift-surface) 60%, transparent) !important;
+    --zen-settings-win-card-border: var(--drift-surface) !important;
+    --zen-settings-win-tile-background: color-mix(in srgb, var(--drift-surface) 40%, transparent) !important;
+    --zen-settings-hover-background: color-mix(in srgb, var(--drift-surface-2) 50%, transparent) !important;
+    --zen-settings-button-background: var(--drift-surface-2) !important;
+    --zen-settings-button-background-hover: var(--drift-surface-3) !important;
+    --zen-settings-separator-color: var(--drift-surface) !important;
+    --zen-settings-sidebar-border-color: var(--drift-surface) !important;
+    --zen-settings-text-color: var(--drift-text) !important;
+    --zen-settings-muted-color: var(--drift-text-dim) !important;
+    --zen-settings-subtitle-color: var(--drift-text-soft) !important;
+    --zen-settings-success-color: var(--drift-green) !important;
+    --zen-settings-warning-color: var(--drift-yellow) !important;
+  }
 }
