@@ -82,6 +82,13 @@
     }
   }
 
+  /* floating sidebar: hide Zen's solid layers so the tinted blur shows.
+     !important because Zen's own rules otherwise win over mod styles */
+  :root[zen-compact-mode="true"] #zen-toolbar-background::before,
+  :root[zen-compact-mode="true"] #zen-toolbar-background::after {
+    background: transparent !important;
+  }
+
   /* each workspace also gets its own text color and accent */
   zen-workspace {
     --toolbox-textcolor: var(--drift-text) !important;
