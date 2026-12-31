@@ -2,7 +2,7 @@
    Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
 /* Zen and Firefox color tokens, used by the window and internal pages */
 @-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
-  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing") {
+  @media -moz-pref("drift-theme", "catppuccin"), -moz-pref("drift-theme", "rosepine"), -moz-pref("drift-theme", "everforest"), -moz-pref("drift-theme", "gruvbox"), -moz-pref("drift-theme", "nord"), -moz-pref("drift-theme", "tokyonight"), -moz-pref("drift-theme", "monochrome"), -moz-pref("drift-theme", "nothing"), -moz-pref("drift-theme", "dracula") {
   :root {
     --drift-accent-hover: color-mix(in srgb, var(--drift-accent) 85%, var(--drift-text));
     --drift-accent-active: color-mix(in srgb, var(--drift-accent) 70%, var(--drift-text));

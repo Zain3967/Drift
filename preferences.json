@@ -47,6 +47,10 @@
       {
         "label": "Nothing",
         "value": "nothing"
+      },
+      {
+        "label": "Dracula",
+        "value": "dracula"
       }
     ]
   },
@@ -654,6 +658,76 @@
         "if": {
           "property": "drift-theme",
           "value": "nothing"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-dracula-variant",
+    "label": "Variant",
+    "defaultValue": "dracula",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Dracula",
+        "value": "dracula"
+      },
+      {
+        "label": "Alucard",
+        "value": "alucard"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "dracula"
+        }
+      }
+    ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-dracula-accent",
+    "label": "Accent color",
+    "defaultValue": "purple",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Cyan",
+        "value": "cyan"
+      },
+      {
+        "label": "Green",
+        "value": "green"
+      },
+      {
+        "label": "Orange",
+        "value": "orange"
+      },
+      {
+        "label": "Pink",
+        "value": "pink"
+      },
+      {
+        "label": "Purple",
+        "value": "purple"
+      },
+      {
+        "label": "Red",
+        "value": "red"
+      },
+      {
+        "label": "Yellow",
+        "value": "yellow"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "dracula"
         }
       }
     ]

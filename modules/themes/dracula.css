@@ -1,0 +1,96 @@
+/* Dracula colors: https://github.com/dracula/dracula-theme
+   Copyright (c) 2023 Dracula Theme, MIT License (licenses/dracula.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "dracula") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #2f3140;
+    --drift-bg-alt: #282a36;
+    --drift-bg-deep: #21222c;
+    --drift-surface: #383a4a;
+    --drift-surface-2: #44475a;
+    --drift-surface-3: #6272a4;
+    --drift-text: #f8f8f2;
+    --drift-text-soft: #d6d6d0;
+    --drift-text-dim: #a3a9c2;
+    --drift-red: #ff5555;
+    --drift-orange: #ffb86c;
+    --drift-yellow: #f1fa8c;
+    --drift-green: #50fa7b;
+    --drift-turquoise: #8be9fd;
+    --drift-sky: #8be9fd;
+    --drift-blue: #6272a4;
+    --drift-lavender: #bd93f9;
+    --drift-purple: #bd93f9;
+    --drift-pink: #ff79c6;
+    --drift-dr-cyan: #8be9fd;
+    --drift-dr-green: #50fa7b;
+    --drift-dr-orange: #ffb86c;
+    --drift-dr-pink: #ff79c6;
+    --drift-dr-purple: #bd93f9;
+    --drift-dr-red: #ff5555;
+    --drift-dr-yellow: #f1fa8c;
+    --drift-accent: var(--drift-dr-purple);
+  }
+
+  @media -moz-pref("drift-dracula-variant", "alucard") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #f7f3e3;
+    --drift-bg-alt: #fffbeb;
+    --drift-bg-deep: #efead8;
+    --drift-surface: #e9e6da;
+    --drift-surface-2: #cfcfde;
+    --drift-surface-3: #b9b9cc;
+    --drift-text: #1f1f1f;
+    --drift-text-soft: #3d3b30;
+    --drift-text-dim: #6c664b;
+    --drift-red: #cb3a2a;
+    --drift-orange: #a34d14;
+    --drift-yellow: #846e15;
+    --drift-green: #14710a;
+    --drift-turquoise: #036a96;
+    --drift-sky: #036a96;
+    --drift-blue: #6272a4;
+    --drift-lavender: #644ac9;
+    --drift-purple: #644ac9;
+    --drift-pink: #a3144d;
+    --drift-dr-cyan: #036a96;
+    --drift-dr-green: #14710a;
+    --drift-dr-orange: #a34d14;
+    --drift-dr-pink: #a3144d;
+    --drift-dr-purple: #644ac9;
+    --drift-dr-red: #cb3a2a;
+    --drift-dr-yellow: #846e15;
+  }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "cyan") {
+    :root { --drift-accent: var(--drift-dr-cyan); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "green") {
+    :root { --drift-accent: var(--drift-dr-green); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "orange") {
+    :root { --drift-accent: var(--drift-dr-orange); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "pink") {
+    :root { --drift-accent: var(--drift-dr-pink); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "purple") {
+    :root { --drift-accent: var(--drift-dr-purple); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "red") {
+    :root { --drift-accent: var(--drift-dr-red); }
+  }
+
+  @media -moz-pref("drift-dracula-accent", "yellow") {
+    :root { --drift-accent: var(--drift-dr-yellow); }
+  }
+  }
+}
