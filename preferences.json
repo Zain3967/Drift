@@ -617,16 +617,6 @@
       },
       {
         "label": "Text",
-        "value": "text"
-      }
-    ],
-    "conditions": [
-      {
-        "not": {
-          "property": "drift-theme",
-          "value": "zen"
-        }
+                "value": "text"
       }
     ]
-  }
-]
