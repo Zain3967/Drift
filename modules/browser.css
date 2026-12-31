@@ -147,6 +147,7 @@
     --panel-border-color: var(--drift-surface) !important;
     --panel-item-hover-bgcolor: var(--drift-surface) !important;
     --panel-item-active-bgcolor: var(--drift-surface-2) !important;
+    --zen-panel-translucent-background: var(--drift-bg) !important;
   }
 
   menupopup > :is(menuitem, menu)[_moz-menuactive] {
