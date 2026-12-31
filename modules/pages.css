@@ -1,0 +1,136 @@
+/* Adapted from Catppuccin for Zen Browser: https://github.com/catppuccin/zen-browser
+   Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
+/* Internal pages */
+@-moz-document url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --in-content-page-background: var(--drift-bg) !important;
+    --in-content-page-color: var(--drift-text) !important;
+    --in-content-text-color: var(--drift-text) !important;
+    --in-content-deemphasized-text: var(--drift-text-dim) !important;
+    --in-content-box-background: var(--drift-bg-alt) !important;
+    --in-content-table-background: var(--drift-bg-alt) !important;
+    --in-content-box-border-color: var(--drift-surface) !important;
+    --in-content-border-color: var(--drift-surface) !important;
+    --in-content-item-hover: var(--drift-surface) !important;
+    --in-content-item-selected: var(--drift-accent) !important;
+    --in-content-table-header-background: var(--drift-accent) !important;
+    --in-content-item-selected-text: var(--drift-on-accent) !important;
+    --in-content-table-header-color: var(--drift-on-accent) !important;
+  }
+
+  ::selection {
+    background-color: var(--drift-accent) !important;
+    color: var(--drift-on-accent) !important;
+  }
+  }
+}
+
+@-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --newtab-background-color: var(--drift-bg) !important;
+    --newtab-background-card: var(--drift-bg-alt) !important;
+    --newtab-layout-panel-background: var(--drift-bg-alt) !important;
+    --newtab-weather-background-color: var(--drift-bg-alt) !important;
+    --newtab-background-color-secondary: var(--drift-surface) !important;
+    --newtab-element-hover-color: var(--drift-surface) !important;
+    --newtab-element-secondary-color: var(--drift-surface) !important;
+    --newtab-button-background: var(--drift-surface) !important;
+    --newtab-card-placeholder-background-color: var(--drift-surface) !important;
+    --newtab-element-active-color: var(--drift-surface-2) !important;
+    --newtab-element-secondary-hover-color: var(--drift-surface-2) !important;
+    --newtab-button-hover-background: var(--drift-surface-2) !important;
+    --newtab-element-secondary-active-color: var(--drift-surface-3) !important;
+    --newtab-button-active-background: var(--drift-surface-3) !important;
+    --newtab-text-primary-color: var(--drift-text) !important;
+    --newtab-contextual-text-primary-color: var(--drift-text) !important;
+    --newtab-wordmark-color: var(--drift-text) !important;
+    --newtab-button-text: var(--drift-text) !important;
+    --newtab-text-secondary-color: var(--drift-text-dim) !important;
+    --newtab-contextual-text-secondary-color: var(--drift-text-dim) !important;
+    --newtab-primary-action-background: var(--drift-accent) !important;
+    --newtab-primary-element-hover-color: var(--drift-accent-hover) !important;
+    --newtab-primary-element-active-color: var(--drift-accent-active) !important;
+    --newtab-primary-element-text-color: var(--drift-on-accent) !important;
+    --newtab-overlay-color: color-mix(in srgb, var(--drift-bg-deep) 70%, transparent) !important;
+    --newtab-status-success: var(--drift-green) !important;
+    --newtab-status-error: var(--drift-red) !important;
+  }
+
+  body {
+    background-color: var(--drift-bg) !important;
+  }
+
+  .card-outer:is(:hover, :focus, .active):not(.placeholder) .card-title {
+    color: var(--drift-accent) !important;
+  }
+  }
+}
+
+@-moz-document url-prefix("about:preferences"), url-prefix("about:settings") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  .main-content,
+  #categories {
+    background-color: var(--drift-bg) !important;
+  }
+
+  moz-card,
+  .card {
+    --card-background-color: var(--drift-bg-alt) !important;
+    --card-border-color: var(--drift-surface) !important;
+  }
+
+  /* Zen's panes and Sine's Mods pane use old groupboxes; draw them like cards */
+  #mainPrefPane :is([data-category^="paneZen"], [data-category="paneSineMods"]) {
+    &.subcategory {
+      margin-block: var(--space-xlarge) var(--space-small) !important;
+      padding-inline: var(--space-xsmall) !important;
+    }
+
+    &.highlighting-group {
+      background-color: var(--drift-bg-alt) !important;
+      border: var(--card-border-width, 1px) solid var(--drift-surface) !important;
+      border-radius: var(--card-border-radius, var(--border-radius-large)) !important;
+      box-shadow: var(--card-box-shadow) !important;
+      padding: var(--space-large) var(--space-xlarge) !important;
+      margin-block: 0 var(--space-large) !important;
+    }
+
+    & :is(button, menulist):not(.primary) {
+      background-color: var(--drift-surface) !important;
+      color: var(--drift-text) !important;
+
+      &:hover {
+        background-color: var(--drift-surface-2) !important;
+      }
+    }
+  }
+  }
+}
+
+@-moz-document url-prefix("about:addons") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --zen-dark-color-mix-base: var(--drift-bg-alt) !important;
+  }
+  .card {
+    background-color: var(--drift-bg-alt) !important;
+  }
+  }
+}
+
+@-moz-document url-prefix("about:protections") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --social-color: var(--drift-purple) !important;
+    --cookie-color: var(--drift-sky) !important;
+    --fingerprinter-color: var(--drift-yellow) !important;
+    --cryptominer-color: var(--drift-lavender) !important;
+    --tracker-color: var(--drift-green) !important;
+  }
+  .card {
+    background-color: var(--drift-bg-alt) !important;
+  }
+  }
+}

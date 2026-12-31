@@ -1,0 +1,91 @@
+/* Adapted from Catppuccin for Zen Browser: https://github.com/catppuccin/zen-browser
+   Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
+/* Zen and Firefox color tokens, used by the window and internal pages */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --drift-accent-hover: color-mix(in srgb, var(--drift-accent) 85%, var(--drift-text));
+    --drift-accent-active: color-mix(in srgb, var(--drift-accent) 70%, var(--drift-text));
+    --drift-on-accent: var(--drift-bg-deep);
+    color-scheme: var(--drift-scheme) !important;
+
+    --zen-primary-color: var(--drift-accent) !important;
+    --in-content-primary-button-background: var(--drift-accent) !important;
+    --in-content-accent-color: var(--drift-accent) !important;
+    --color-accent-primary: var(--drift-accent) !important;
+    --focus-outline-color: var(--drift-accent) !important;
+    --link-color: var(--drift-accent) !important;
+    --link-color-visited: var(--drift-accent) !important;
+    --in-content-primary-button-background-hover: var(--drift-accent-hover) !important;
+    --color-accent-primary-hover: var(--drift-accent-hover) !important;
+    --link-color-hover: var(--drift-accent-hover) !important;
+    --in-content-primary-button-background-active: var(--drift-accent-active) !important;
+    --color-accent-primary-active: var(--drift-accent-active) !important;
+    --link-color-active: var(--drift-accent-active) !important;
+    --in-content-primary-button-text-color: var(--drift-on-accent) !important;
+    --button-text-color-primary: var(--drift-on-accent) !important;
+    --button-text-color-destructive: var(--drift-on-accent) !important;
+    --text-color-accent-primary-selected: var(--drift-on-accent) !important;
+    --zen-branding-bg-reverse: var(--drift-text) !important;
+    --zen-colors-primary-foreground: var(--drift-text) !important;
+    --zen-secondary-btn-color: var(--drift-text) !important;
+    --button-text-color: var(--drift-text) !important;
+    --text-color: var(--drift-text) !important;
+    --arrowpanel-color: var(--drift-text) !important;
+    --panel-text-color: var(--drift-text) !important;
+    --icon-color: var(--drift-text-soft) !important;
+    --zen-branding-paper: var(--drift-bg) !important;
+    --zen-branding-bg: var(--drift-bg) !important;
+    --zen-dialog-background: var(--drift-bg) !important;
+    --zen-in-content-dialog-background: var(--drift-bg) !important;
+    --background-color-canvas: var(--drift-bg) !important;
+    --arrowpanel-background: var(--drift-bg) !important;
+    --panel-background-color: var(--drift-bg) !important;
+    --popup-background-color: var(--drift-bg) !important;
+    --zen-colors-tertiary: var(--drift-bg-alt) !important;
+    --background-color-box: var(--drift-bg-alt) !important;
+    --table-row-background-color-alternate: var(--drift-bg-alt) !important;
+    --zen-branding-dark: var(--drift-bg-deep) !important;
+    --zen-colors-primary: var(--drift-surface) !important;
+    --zen-colors-border: var(--drift-surface) !important;
+    --zen-colors-input-bg: var(--drift-surface) !important;
+    --zen-urlbar-background: var(--drift-surface) !important;
+    --background-color-box-info: var(--drift-surface) !important;
+    --border-color-deemphasized: var(--drift-surface) !important;
+    --arrowpanel-border-color: var(--drift-surface) !important;
+    --panel-border-color: var(--drift-surface) !important;
+    --panel-separator-color: var(--drift-surface) !important;
+    --popup-border-color: var(--drift-surface) !important;
+    --zen-colors-secondary: var(--drift-surface-2) !important;
+    --zen-colors-hover-bg: var(--drift-surface-2) !important;
+    --zen-input-border-color: var(--drift-surface-2) !important;
+    --border-color: var(--drift-surface-2) !important;
+    --input-border-color: var(--drift-surface-2) !important;
+    --border-color-interactive: var(--drift-surface-3) !important;
+    --button-background-color-destructive: var(--drift-red) !important;
+    --text-color-error: var(--drift-red) !important;
+    --border-color-error: var(--drift-red) !important;
+    --icon-color-critical: var(--drift-red) !important;
+    --icon-color-warning: var(--drift-yellow) !important;
+    --icon-color-success: var(--drift-green) !important;
+    --icon-color-information: var(--drift-blue) !important;
+    --zen-colors-border-contrast: color-mix(in srgb, var(--drift-surface-2) 50%, transparent) !important;
+    --background-color-list-item-hover: color-mix(in srgb, var(--drift-accent) 20%, transparent) !important;
+    --button-background-color-destructive-hover: color-mix(in srgb, var(--drift-red) 85%, var(--drift-text)) !important;
+    --button-background-color-destructive-active: color-mix(in srgb, var(--drift-red) 70%, var(--drift-text)) !important;
+    --background-color-critical: color-mix(in srgb, var(--drift-red) 18%, var(--drift-bg)) !important;
+    --background-color-warning: color-mix(in srgb, var(--drift-yellow) 18%, var(--drift-bg)) !important;
+    --background-color-success: color-mix(in srgb, var(--drift-green) 18%, var(--drift-bg)) !important;
+    --background-color-information: color-mix(in srgb, var(--drift-blue) 18%, var(--drift-bg)) !important;
+  }
+
+  .identity-color-blue { --identity-tab-color: var(--drift-blue) !important; --identity-icon-color: var(--drift-blue) !important; }
+  .identity-color-turquoise { --identity-tab-color: var(--drift-turquoise) !important; --identity-icon-color: var(--drift-turquoise) !important; }
+  .identity-color-green { --identity-tab-color: var(--drift-green) !important; --identity-icon-color: var(--drift-green) !important; }
+  .identity-color-yellow { --identity-tab-color: var(--drift-yellow) !important; --identity-icon-color: var(--drift-yellow) !important; }
+  .identity-color-orange { --identity-tab-color: var(--drift-orange) !important; --identity-icon-color: var(--drift-orange) !important; }
+  .identity-color-red { --identity-tab-color: var(--drift-red) !important; --identity-icon-color: var(--drift-red) !important; }
+  .identity-color-pink { --identity-tab-color: var(--drift-pink) !important; --identity-icon-color: var(--drift-pink) !important; }
+  .identity-color-purple { --identity-tab-color: var(--drift-purple) !important; --identity-icon-color: var(--drift-purple) !important; }
+  }
+}

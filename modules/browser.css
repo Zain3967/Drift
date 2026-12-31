@@ -1,0 +1,165 @@
+/* Adapted from Catppuccin for Zen Browser: https://github.com/catppuccin/zen-browser
+   Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
+/* Browser window: sidebar, toolbar, URL bar, tabs, menus and icons */
+@media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --drift-icon-fill: var(--drift-accent);
+  }
+
+  @media -moz-pref("drift-icon-color", "text") {
+    :root { --drift-icon-fill: var(--drift-text); }
+  }
+
+  :root {
+    --zen-main-browser-background: var(--drift-bg-alt) !important;
+    --zen-main-browser-background-toolbar: var(--drift-bg-alt) !important;
+    --zen-themed-toolbar-bg: var(--drift-bg-alt) !important;
+    --zen-themed-toolbar-bg-transparent: var(--drift-bg-alt) !important;
+    --toolbar-bgcolor: var(--drift-bg-alt) !important;
+    --sidebar-background-color: var(--drift-bg-alt) !important;
+    --lwt-sidebar-background-color: var(--drift-bg-alt) !important;
+    --toolbox-bgcolor-inactive: var(--drift-bg-alt) !important;
+    --toolbox-textcolor: var(--drift-text) !important;
+    --toolbar-color: var(--drift-text) !important;
+    --lwt-text-color: var(--drift-text) !important;
+    --sidebar-text-color: var(--drift-text) !important;
+    --lwt-sidebar-text-color: var(--drift-text) !important;
+    --toolbar-field-color: var(--drift-text) !important;
+    --toolbar-field-focus-color: var(--drift-text) !important;
+    --urlbar-box-text-color: var(--drift-text) !important;
+    --urlbarView-highlight-color: var(--drift-text) !important;
+    --tab-selected-textcolor: var(--drift-text) !important;
+    --toolbox-textcolor-inactive: var(--drift-text-dim) !important;
+    --urlbarView-action-color: var(--drift-text-dim) !important;
+    --toolbar-field-background-color: var(--drift-surface) !important;
+    --toolbar-field-focus-background-color: var(--drift-surface) !important;
+    --urlbar-box-bgcolor: var(--drift-surface) !important;
+    --urlbarView-highlight-background: var(--drift-surface) !important;
+    --urlbarView-separator-color: var(--drift-surface) !important;
+    --urlbar-box-hover-bgcolor: var(--drift-surface-2) !important;
+    --urlbar-box-active-bgcolor: var(--drift-surface-2) !important;
+    --toolbarbutton-background-color-active: var(--drift-surface-2) !important;
+    --zen-pinned-separator-color: var(--drift-surface-2) !important;
+    --zen-appcontent-border: 1px solid var(--drift-surface) !important;
+    --toolbar-color-scheme: var(--drift-scheme) !important;
+    --toolbar-field-border-color: transparent !important;
+    --toolbarbutton-icon-fill: var(--drift-icon-fill) !important;
+    --toolbarbutton-icon-fill-attention: var(--drift-accent) !important;
+    --attention-dot-color: var(--drift-accent) !important;
+    --toolbarbutton-background-color-hover: color-mix(in srgb, var(--drift-surface-2) 60%, transparent) !important;
+    --zen-toolbar-element-bg: color-mix(in srgb, var(--drift-surface) 70%, transparent) !important;
+    --zen-toolbar-element-bg-hover: color-mix(in srgb, var(--drift-surface-2) 60%, transparent) !important;
+    --tab-background-color-hover: color-mix(in srgb, var(--drift-surface) 70%, transparent) !important;
+    --zen-sidebar-notification-bg: var(--drift-bg) !important;
+    --zen-sidebar-themed-icon-fill: var(--drift-icon-fill) !important;
+  }
+
+  :root[zen-private-window="true"] {
+    --zen-main-browser-background: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-toolbar: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-old: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-toolbar-old: var(--drift-bg-deep) !important;
+  }
+
+  /* Zen writes the workspace gradient inline on these, so target them directly */
+  #zen-browser-background,
+  #zen-toolbar-background {
+    --zen-main-browser-background: var(--drift-bg-alt) !important;
+    --zen-main-browser-background-toolbar: var(--drift-bg-alt) !important;
+    --zen-main-browser-background-old: var(--drift-bg-alt) !important;
+    --zen-main-browser-background-toolbar-old: var(--drift-bg-alt) !important;
+
+    :root[zen-private-window="true"] & {
+    --zen-main-browser-background: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-toolbar: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-old: var(--drift-bg-deep) !important;
+    --zen-main-browser-background-toolbar-old: var(--drift-bg-deep) !important;
+    }
+  }
+
+  /* each workspace also gets its own text color and accent */
+  zen-workspace {
+    --toolbox-textcolor: var(--drift-text) !important;
+    --zen-primary-color: var(--drift-accent) !important;
+    color-scheme: var(--drift-scheme) !important;
+  }
+
+  #main-window :is(#browser, panel, menupopup) {
+    color-scheme: var(--drift-scheme) !important;
+  }
+
+  /* icons: Zen redefines the fill variable on some elements, so set fill directly */
+  :is(toolbar, #zen-sidebar-top-buttons, #zen-sidebar-foot-buttons)
+    toolbarbutton:not([disabled])
+    > :is(.toolbarbutton-icon, .toolbarbutton-badge-stack) {
+    fill: var(--drift-icon-fill) !important;
+  }
+
+  zen-workspace,
+  .tabbrowser-tab {
+    --tab-background-color-selected: var(--drift-surface) !important;
+  }
+
+  .tabbrowser-tab[zen-essential="true"] .tab-background {
+    --zen-essential-tab-selected-bg: var(--drift-surface) !important;
+    --zen-essential-tab-selected-bg-hover: var(--drift-surface-2) !important;
+  }
+
+  .tabbrowser-tab:is([visuallyselected], [multiselected]) .tab-label {
+    color: var(--drift-text) !important;
+  }
+
+  .tab-icon-overlay:is([soundplaying], [muted], [activemedia-blocked]) {
+    color: var(--drift-accent) !important;
+  }
+
+  #urlbar .urlbar-background {
+    --zen-urlbar-background-base: var(--drift-bg) !important;
+    --zen-urlbar-background-transparent: var(--drift-bg) !important;
+    outline-color: var(--drift-surface-2) !important;
+  }
+
+  #urlbar:not([breakout-extend]) .urlbar-background {
+    --zen-urlbar-background-base: var(--drift-surface) !important;
+    --zen-urlbar-background-transparent: var(--drift-surface) !important;
+    outline-color: transparent !important;
+  }
+
+  #urlbar-input::selection,
+  .searchbar-textbox::selection {
+    background-color: var(--drift-accent) !important;
+    color: var(--drift-on-accent) !important;
+  }
+
+  .urlbarView-url,
+  .urlbarView-row[type="switchtab"] .urlbarView-action {
+    color: var(--drift-accent) !important;
+  }
+
+  .urlbarView-row[selected] :is(.urlbarView-title, .urlbarView-url, .urlbarView-action) {
+    color: var(--drift-text) !important;
+  }
+
+  menupopup,
+  panel {
+    --panel-background: var(--drift-bg) !important;
+    --panel-color: var(--drift-text) !important;
+    --panel-border-color: var(--drift-surface) !important;
+    --panel-item-hover-bgcolor: var(--drift-surface) !important;
+    --panel-item-active-bgcolor: var(--drift-surface-2) !important;
+  }
+
+  menupopup > :is(menuitem, menu)[_moz-menuactive] {
+    background-color: var(--drift-surface) !important;
+    color: var(--drift-text) !important;
+  }
+
+  #zen-toast-container .zen-toast {
+    background: var(--drift-surface) !important;
+    color: var(--drift-text) !important;
+  }
+
+  #zenEditBookmarkPanelFaviconContainer {
+    background: var(--drift-bg-deep) !important;
+  }
+}

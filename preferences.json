@@ -127,5 +127,30 @@
         }
       }
     ]
+  },
+  {
+    "type": "dropdown",
+    "property": "drift-icon-color",
+    "label": "Icon color",
+    "defaultValue": "accent",
+    "placeholder": false,
+    "options": [
+      {
+        "label": "Accent",
+        "value": "accent"
+      },
+      {
+        "label": "Text",
+        "value": "text"
+      }
+    ],
+    "conditions": [
+      {
+        "if": {
+          "property": "drift-theme",
+          "value": "catppuccin"
+        }
+      }
+    ]
   }
 ]

@@ -1,147 +1,216 @@
 /* Catppuccin colors: https://github.com/catppuccin/palette
-   Zen variable mapping adapted from https://github.com/catppuccin/zen-browser
    Copyright (c) 2021 Catppuccin, MIT License (licenses/catppuccin.txt) */
+@-moz-document url-prefix("chrome:"), url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:newtab"), url-prefix("about:home"), url-prefix("about:privatebrowsing"), url-prefix("about:protections"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:downloads"), url-prefix("about:logins"), url-prefix("about:processes") {
+  @media -moz-pref("drift-theme", "catppuccin") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #1e1e2e;
+    --drift-bg-alt: #181825;
+    --drift-bg-deep: #11111b;
+    --drift-surface: #313244;
+    --drift-surface-2: #45475a;
+    --drift-surface-3: #585b70;
+    --drift-text: #cdd6f4;
+    --drift-text-soft: #bac2de;
+    --drift-text-dim: #a6adc8;
+    --drift-red: #f38ba8;
+    --drift-orange: #fab387;
+    --drift-yellow: #f9e2af;
+    --drift-green: #a6e3a1;
+    --drift-turquoise: #94e2d5;
+    --drift-sky: #89dceb;
+    --drift-blue: #89b4fa;
+    --drift-lavender: #b4befe;
+    --drift-purple: #cba6f7;
+    --drift-pink: #f5c2e7;
+    --drift-ctp-rosewater: #f5e0dc;
+    --drift-ctp-flamingo: #f2cdcd;
+    --drift-ctp-pink: #f5c2e7;
+    --drift-ctp-mauve: #cba6f7;
+    --drift-ctp-red: #f38ba8;
+    --drift-ctp-maroon: #eba0ac;
+    --drift-ctp-peach: #fab387;
+    --drift-ctp-yellow: #f9e2af;
+    --drift-ctp-green: #a6e3a1;
+    --drift-ctp-teal: #94e2d5;
+    --drift-ctp-sky: #89dceb;
+    --drift-ctp-sapphire: #74c7ec;
+    --drift-ctp-blue: #89b4fa;
+    --drift-ctp-lavender: #b4befe;
+    --drift-accent: var(--drift-ctp-mauve);
+  }
 
-/* base rule: Mocha Mauve, so nothing is ever undefined */
-:root:has([drift-theme="catppuccin"]) {
-  color-scheme: dark;
-  --drift-ctp-base: #1e1e2e;
-  --drift-ctp-mantle: #181825;
-  --drift-ctp-crust: #11111b;
-  --drift-ctp-surface0: #313244;
-  --drift-ctp-text: #cdd6f4;
-  --drift-ctp-rosewater: #f5e0dc;
-  --drift-ctp-flamingo: #f2cdcd;
-  --drift-ctp-pink: #f5c2e7;
-  --drift-ctp-mauve: #cba6f7;
-  --drift-ctp-red: #f38ba8;
-  --drift-ctp-maroon: #eba0ac;
-  --drift-ctp-peach: #fab387;
-  --drift-ctp-yellow: #f9e2af;
-  --drift-ctp-green: #a6e3a1;
-  --drift-ctp-teal: #94e2d5;
-  --drift-ctp-sky: #89dceb;
-  --drift-ctp-sapphire: #74c7ec;
-  --drift-ctp-blue: #89b4fa;
-  --drift-ctp-lavender: #b4befe;
+  @media -moz-pref("drift-catppuccin-flavor", "latte") {
+  :root {
+    --drift-scheme: light;
+    --drift-bg: #eff1f5;
+    --drift-bg-alt: #e6e9ef;
+    --drift-bg-deep: #dce0e8;
+    --drift-surface: #ccd0da;
+    --drift-surface-2: #bcc0cc;
+    --drift-surface-3: #acb0be;
+    --drift-text: #4c4f69;
+    --drift-text-soft: #5c5f77;
+    --drift-text-dim: #6c6f85;
+    --drift-red: #d20f39;
+    --drift-orange: #fe640b;
+    --drift-yellow: #df8e1d;
+    --drift-green: #40a02b;
+    --drift-turquoise: #179299;
+    --drift-sky: #04a5e5;
+    --drift-blue: #1e66f5;
+    --drift-lavender: #7287fd;
+    --drift-purple: #8839ef;
+    --drift-pink: #ea76cb;
+    --drift-ctp-rosewater: #dc8a78;
+    --drift-ctp-flamingo: #dd7878;
+    --drift-ctp-pink: #ea76cb;
+    --drift-ctp-mauve: #8839ef;
+    --drift-ctp-red: #d20f39;
+    --drift-ctp-maroon: #e64553;
+    --drift-ctp-peach: #fe640b;
+    --drift-ctp-yellow: #df8e1d;
+    --drift-ctp-green: #40a02b;
+    --drift-ctp-teal: #179299;
+    --drift-ctp-sky: #04a5e5;
+    --drift-ctp-sapphire: #209fb5;
+    --drift-ctp-blue: #1e66f5;
+    --drift-ctp-lavender: #7287fd;
+  }
+  }
 
-  --drift-accent: var(--drift-ctp-mauve);
-  --drift-bg: var(--drift-ctp-base);
-  --drift-bg-alt: var(--drift-ctp-mantle);
-  --drift-bg-deep: var(--drift-ctp-crust);
-  --drift-surface: var(--drift-ctp-surface0);
-  --drift-text: var(--drift-ctp-text);
-}
+  @media -moz-pref("drift-catppuccin-flavor", "frappe") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #303446;
+    --drift-bg-alt: #292c3c;
+    --drift-bg-deep: #232634;
+    --drift-surface: #414559;
+    --drift-surface-2: #51576d;
+    --drift-surface-3: #626880;
+    --drift-text: #c6d0f5;
+    --drift-text-soft: #b5bfe2;
+    --drift-text-dim: #a5adce;
+    --drift-red: #e78284;
+    --drift-orange: #ef9f76;
+    --drift-yellow: #e5c890;
+    --drift-green: #a6d189;
+    --drift-turquoise: #81c8be;
+    --drift-sky: #99d1db;
+    --drift-blue: #8caaee;
+    --drift-lavender: #babbf1;
+    --drift-purple: #ca9ee6;
+    --drift-pink: #f4b8e4;
+    --drift-ctp-rosewater: #f2d5cf;
+    --drift-ctp-flamingo: #eebebe;
+    --drift-ctp-pink: #f4b8e4;
+    --drift-ctp-mauve: #ca9ee6;
+    --drift-ctp-red: #e78284;
+    --drift-ctp-maroon: #ea999c;
+    --drift-ctp-peach: #ef9f76;
+    --drift-ctp-yellow: #e5c890;
+    --drift-ctp-green: #a6d189;
+    --drift-ctp-teal: #81c8be;
+    --drift-ctp-sky: #99d1db;
+    --drift-ctp-sapphire: #85c1dc;
+    --drift-ctp-blue: #8caaee;
+    --drift-ctp-lavender: #babbf1;
+  }
+  }
 
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="latte"]) {
-  color-scheme: light;
-  --drift-ctp-base: #eff1f5;
-  --drift-ctp-mantle: #e6e9ef;
-  --drift-ctp-crust: #dce0e8;
-  --drift-ctp-surface0: #ccd0da;
-  --drift-ctp-text: #4c4f69;
-  --drift-ctp-rosewater: #dc8a78;
-  --drift-ctp-flamingo: #dd7878;
-  --drift-ctp-pink: #ea76cb;
-  --drift-ctp-mauve: #8839ef;
-  --drift-ctp-red: #d20f39;
-  --drift-ctp-maroon: #e64553;
-  --drift-ctp-peach: #fe640b;
-  --drift-ctp-yellow: #df8e1d;
-  --drift-ctp-green: #40a02b;
-  --drift-ctp-teal: #179299;
-  --drift-ctp-sky: #04a5e5;
-  --drift-ctp-sapphire: #209fb5;
-  --drift-ctp-blue: #1e66f5;
-  --drift-ctp-lavender: #7287fd;
-}
+  @media -moz-pref("drift-catppuccin-flavor", "macchiato") {
+  :root {
+    --drift-scheme: dark;
+    --drift-bg: #24273a;
+    --drift-bg-alt: #1e2030;
+    --drift-bg-deep: #181926;
+    --drift-surface: #363a4f;
+    --drift-surface-2: #494d64;
+    --drift-surface-3: #5b6078;
+    --drift-text: #cad3f5;
+    --drift-text-soft: #b8c0e0;
+    --drift-text-dim: #a5adcb;
+    --drift-red: #ed8796;
+    --drift-orange: #f5a97f;
+    --drift-yellow: #eed49f;
+    --drift-green: #a6da95;
+    --drift-turquoise: #8bd5ca;
+    --drift-sky: #91d7e3;
+    --drift-blue: #8aadf4;
+    --drift-lavender: #b7bdf8;
+    --drift-purple: #c6a0f6;
+    --drift-pink: #f5bde6;
+    --drift-ctp-rosewater: #f4dbd6;
+    --drift-ctp-flamingo: #f0c6c6;
+    --drift-ctp-pink: #f5bde6;
+    --drift-ctp-mauve: #c6a0f6;
+    --drift-ctp-red: #ed8796;
+    --drift-ctp-maroon: #ee99a0;
+    --drift-ctp-peach: #f5a97f;
+    --drift-ctp-yellow: #eed49f;
+    --drift-ctp-green: #a6da95;
+    --drift-ctp-teal: #8bd5ca;
+    --drift-ctp-sky: #91d7e3;
+    --drift-ctp-sapphire: #7dc4e4;
+    --drift-ctp-blue: #8aadf4;
+    --drift-ctp-lavender: #b7bdf8;
+  }
+  }
 
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="frappe"]) {
-  color-scheme: dark;
-  --drift-ctp-base: #303446;
-  --drift-ctp-mantle: #292c3c;
-  --drift-ctp-crust: #232634;
-  --drift-ctp-surface0: #414559;
-  --drift-ctp-text: #c6d0f5;
-  --drift-ctp-rosewater: #f2d5cf;
-  --drift-ctp-flamingo: #eebebe;
-  --drift-ctp-pink: #f4b8e4;
-  --drift-ctp-mauve: #ca9ee6;
-  --drift-ctp-red: #e78284;
-  --drift-ctp-maroon: #ea999c;
-  --drift-ctp-peach: #ef9f76;
-  --drift-ctp-yellow: #e5c890;
-  --drift-ctp-green: #a6d189;
-  --drift-ctp-teal: #81c8be;
-  --drift-ctp-sky: #99d1db;
-  --drift-ctp-sapphire: #85c1dc;
-  --drift-ctp-blue: #8caaee;
-  --drift-ctp-lavender: #babbf1;
-}
+  @media -moz-pref("drift-catppuccin-accent", "rosewater") {
+    :root { --drift-accent: var(--drift-ctp-rosewater); }
+  }
 
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-flavor="macchiato"]) {
-  color-scheme: dark;
-  --drift-ctp-base: #24273a;
-  --drift-ctp-mantle: #1e2030;
-  --drift-ctp-crust: #181926;
-  --drift-ctp-surface0: #363a4f;
-  --drift-ctp-text: #cad3f5;
-  --drift-ctp-rosewater: #f4dbd6;
-  --drift-ctp-flamingo: #f0c6c6;
-  --drift-ctp-pink: #f5bde6;
-  --drift-ctp-mauve: #c6a0f6;
-  --drift-ctp-red: #ed8796;
-  --drift-ctp-maroon: #ee99a0;
-  --drift-ctp-peach: #f5a97f;
-  --drift-ctp-yellow: #eed49f;
-  --drift-ctp-green: #a6da95;
-  --drift-ctp-teal: #8bd5ca;
-  --drift-ctp-sky: #91d7e3;
-  --drift-ctp-sapphire: #7dc4e4;
-  --drift-ctp-blue: #8aadf4;
-  --drift-ctp-lavender: #b7bdf8;
-}
+  @media -moz-pref("drift-catppuccin-accent", "flamingo") {
+    :root { --drift-accent: var(--drift-ctp-flamingo); }
+  }
 
-/* accents */
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="rosewater"]) {
-  --drift-accent: var(--drift-ctp-rosewater);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="flamingo"]) {
-  --drift-accent: var(--drift-ctp-flamingo);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="pink"]) {
-  --drift-accent: var(--drift-ctp-pink);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="mauve"]) {
-  --drift-accent: var(--drift-ctp-mauve);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="red"]) {
-  --drift-accent: var(--drift-ctp-red);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="maroon"]) {
-  --drift-accent: var(--drift-ctp-maroon);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="peach"]) {
-  --drift-accent: var(--drift-ctp-peach);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="yellow"]) {
-  --drift-accent: var(--drift-ctp-yellow);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="green"]) {
-  --drift-accent: var(--drift-ctp-green);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="teal"]) {
-  --drift-accent: var(--drift-ctp-teal);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="sky"]) {
-  --drift-accent: var(--drift-ctp-sky);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="sapphire"]) {
-  --drift-accent: var(--drift-ctp-sapphire);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="blue"]) {
-  --drift-accent: var(--drift-ctp-blue);
-}
-:root:has([drift-theme="catppuccin"]):has([drift-catppuccin-accent="lavender"]) {
-  --drift-accent: var(--drift-ctp-lavender);
+  @media -moz-pref("drift-catppuccin-accent", "pink") {
+    :root { --drift-accent: var(--drift-ctp-pink); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "mauve") {
+    :root { --drift-accent: var(--drift-ctp-mauve); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "red") {
+    :root { --drift-accent: var(--drift-ctp-red); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "maroon") {
+    :root { --drift-accent: var(--drift-ctp-maroon); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "peach") {
+    :root { --drift-accent: var(--drift-ctp-peach); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "yellow") {
+    :root { --drift-accent: var(--drift-ctp-yellow); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "green") {
+    :root { --drift-accent: var(--drift-ctp-green); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "teal") {
+    :root { --drift-accent: var(--drift-ctp-teal); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "sky") {
+    :root { --drift-accent: var(--drift-ctp-sky); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "sapphire") {
+    :root { --drift-accent: var(--drift-ctp-sapphire); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "blue") {
+    :root { --drift-accent: var(--drift-ctp-blue); }
+  }
+
+  @media -moz-pref("drift-catppuccin-accent", "lavender") {
+    :root { --drift-accent: var(--drift-ctp-lavender); }
+  }
+  }
 }
