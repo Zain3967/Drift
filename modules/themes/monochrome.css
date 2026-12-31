@@ -3,12 +3,12 @@
   @media -moz-pref("drift-theme", "monochrome") {
   :root {
     --drift-scheme: dark;
-    --drift-bg: #1e1e1e;
-    --drift-bg-alt: #161616;
-    --drift-bg-deep: #0f0f0f;
-    --drift-surface: #2c2c2c;
-    --drift-surface-2: #3a3a3a;
-    --drift-surface-3: #4a4a4a;
+    --drift-bg: #000000;
+    --drift-bg-alt: #000000;
+    --drift-bg-deep: #000000;
+    --drift-surface: #0e0e0e;
+    --drift-surface-2: #1a1a1a;
+    --drift-surface-3: #2a2a2a;
     --drift-text: #e6e6e6;
     --drift-text-soft: #c4c4c4;
     --drift-text-dim: #9a9a9a;
