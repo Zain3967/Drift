@@ -220,15 +220,9 @@
     ],
     "conditions": [
       {
-        "if": {
+        "not": {
           "property": "drift-theme",
-          "value": "catppuccin"
-        }
-      },
-      {
-        "if": {
-          "property": "drift-theme",
-          "value": "rosepine"
+          "value": "zen"
         }
       }
     ]
